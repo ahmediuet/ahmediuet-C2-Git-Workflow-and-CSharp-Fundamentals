@@ -3,4 +3,7 @@ decimal basicSalary = 8000m;
 decimal grossSales = 210000m;
 decimal returnedProducts = 6000m;
 decimal monthlyTarget = 120000m;
+bool isvalid = false;
+string errorMessage = "";
+
 decimal netSales = grossSales - returnedProducts;
