@@ -37,7 +37,9 @@ if (isValid)
 {
     decimal netSales = grossSales - returnedProducts;
 
+
     Console.WriteLine($"Net Sales: {netSales}");
+    decimal targetAchievement = (netSales / monthlyTarget) * 100m;
 }
 else
 {
