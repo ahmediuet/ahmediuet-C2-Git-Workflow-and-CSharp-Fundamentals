@@ -94,6 +94,22 @@ if (isValid)
     Console.WriteLine($"Commission: {commission:F2} EGP");
     Console.WriteLine($"Performance Bonus: {bonus:F2} EGP");
     Console.WriteLine($"Final Compensation: {finalCompensation:F2} EGP");
+    Console.WriteLine("===== DEBUG OUTPUT =====");
+    Console.WriteLine($"employeeName: {employeeName}");
+    Console.WriteLine($"basicSalary: {basicSalary}");
+    Console.WriteLine($"grossSales: {grossSales}");
+    Console.WriteLine($"returnedProducts: {returnedProducts}");
+    Console.WriteLine($"monthlyTarget: {monthlyTarget}");
+    Console.WriteLine($"isValid: {isValid}");
+    Console.WriteLine($"errorMessage: {errorMessage}");
+    Console.WriteLine($"netSales: {netSales}");
+    Console.WriteLine($"targetAchievement: {targetAchievement}");
+    Console.WriteLine($"commissionRate: {commissionRate}");
+    Console.WriteLine($"commission: {commission}");
+    Console.WriteLine($"returnRate: {returnRate}");
+    Console.WriteLine($"bonus: {bonus}");
+    Console.WriteLine($"finalCompensation: {finalCompensation}");
+    Console.WriteLine($"performanceStatus: {performanceStatus}");
 }
 else
 {
