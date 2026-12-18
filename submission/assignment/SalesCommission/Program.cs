@@ -81,6 +81,24 @@ if (isValid)
     }
 
     decimal finalCompensation = basicSalary + commission + bonus;
+    string performanceStatus;
+
+    if (targetAchievement >= 150m)
+    {
+        performanceStatus = "Outstanding";
+    }
+    else if (targetAchievement >= 100m)
+    {
+        performanceStatus = "Target Achieved";
+    }
+    else if (targetAchievement >= 50m)
+    {
+        performanceStatus = "Below Target";
+    }
+    else
+    {
+        performanceStatus = "Needs Improvement";
+    }
     Console.WriteLine("SALES COMMISSION REPORT");
     Console.WriteLine($"Employee Name: {employeeName}");
     Console.WriteLine($"Basic Salary: {basicSalary:F2} EGP");
@@ -93,8 +111,11 @@ if (isValid)
     Console.WriteLine($"Commission Rate: {commissionRate * 100m:F2}%");
     Console.WriteLine($"Commission: {commission:F2} EGP");
     Console.WriteLine($"Performance Bonus: {bonus:F2} EGP");
-    Console.WriteLine($"Final Compensation: {finalCompensation:F2} EGP");
-}
+
+     Console.WriteLine($"Final Compensation: {finalCompensation:F2} EGP");
+    Console.WriteLine($"Performance Status: {performanceStatus}");
+}  
+
 else
 {
     Console.WriteLine(errorMessage);
