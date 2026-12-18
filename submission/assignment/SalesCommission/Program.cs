@@ -61,7 +61,9 @@ if (isValid)
     decimal commission = netSales * commissionRate;
     decimal returnRate = (returnedProducts / grossSales) * 100m;
 
-    Console.WriteLine($"Net Sales: {netSales}");
+    Console.WriteLine("SALES REPORT");
+    Console.WriteLine($"Employee Name: {employeeName}");
+    Console.WriteLine($"Basic Salary: {basicSalary:F2} EGP");
 }
 else
 {
