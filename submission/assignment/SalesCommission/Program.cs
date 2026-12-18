@@ -69,6 +69,9 @@ if (isValid)
     Console.WriteLine($"Net Sales: {netSales:F2} EGP");
     Console.WriteLine($"Monthly Target: {monthlyTarget:F2} EGP");
     Console.WriteLine($"Target Achievement: {targetAchievement:F2}%");
+    Console.WriteLine($"Return Rate: {returnRate:F2}%");
+    Console.WriteLine($"Commission Rate: {commissionRate * 100m:F2}%");
+    Console.WriteLine($"Commission: {commission:F2} EGP");
 }
 else
 {
