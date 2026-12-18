@@ -40,14 +40,17 @@ if (isValid)
     decimal targetAchievement = (netSales / monthlyTarget) * 100m;
 
     decimal commissionRate = 0m;
-
     if (targetAchievement < 50m)
     {
         commissionRate = 0m;
     }
-    else if (targetAchievement < 100m)
+    else if (targetAchievement < 75m)
     {
         commissionRate = 0.02m;
+    }
+    else if (targetAchievement < 100m)
+    {
+        commissionRate = 0.03m;
     }
     else if (targetAchievement < 150m)
     {
