@@ -55,7 +55,7 @@ if (isValid)
     }
     else
     {
-        commissionRate = 0.08m;
+        commissionRate = 0.10m;
     }
 
     decimal commission = netSales * commissionRate;
