@@ -59,6 +59,7 @@ if (isValid)
     }
 
     decimal commission = netSales * commissionRate;
+    decimal returnRate = (returnedProducts / grossSales) * 100m;
 
     Console.WriteLine($"Net Sales: {netSales}");
 }
